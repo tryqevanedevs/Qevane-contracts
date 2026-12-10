@@ -14,4 +14,6 @@ Run `forge test`. Call `register(bytes32 digest)` with the SHA-256 payload diges
 
 Development baseline; no deployed network, partnerships, or production verification is implied.
 
-Official project domain: [qevane.com](https://qevane.com) (hosting configuration pending).
+Official project domain: [qevane.com](https://qevane.com).
+
+[Developer portal source](https://github.com/tryqevanedevs/Qevane-docs) · Intended hostname: `docs.qevane.com` (activation pending).
